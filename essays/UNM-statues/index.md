@@ -15,20 +15,25 @@ start:                                   # the year your story begins, shown on 
 layout: essay
 ---
 
-This first paragraph should give readers a quick way into your topic. Start with a scene, a question, a surprising fact, or a problem your essay will explain. You do not need to summarize everything here. Help the reader understand why this campus place, person, organization, object, or event deserves attention.
+Among the numerous public art installations on campus, you'll encounter many iterations of the University's mascot, the Lobo. First suggested in 1920, the Lobo is a recognizable and beloved school symbol, representing teamwork and fearlessness.[^mascot] Let's take a tour of the statues around campus.
 
-Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
+{% include images/figure.html class="img-center" width="100%" height="100" caption="One of the smaller _Spirit of the Lobo_ statues posed near the Duck Pond" image-path="lobo-snow-1.jpg"%}
 
-## Main Story
+## Lobo In Tight Grove
 
-Use this section to tell the most important part of the history. Keep paragraphs short enough for online reading. A good paragraph usually develops one idea, source, moment, or change over time.
+{% include images/figure.html class="img-center" width="100%" height="100" caption="Sculpture Dedication. December 8, 1997." image-path="lobo-tight-grove-5.jpg"%} 
 
-Use specific evidence from the archive. Name dates, people, places, decisions, conflicts, renovations, controversies, or missing records when they matter. The goal is not just to list facts. The goal is to explain what those facts reveal about UNM and its history.
+Where might you encounter a real Lobo? While it is unlikely you'll ever stumble across a Mexican grey wolf in the wild, you _can_ find them in the mountain ranges of New Mexico. But, with a bit of wonder, you can imagine encountering one in its natural habitat with a visit to the Lobo in Tight Grove. Situated among century-old ponderosa pines, you'll find the UNM Lobo surveilling the corner of University and Central. The statue, sculpted by Michelle Middleton and cast by Richard Wortman, was a gift from the Alumni Association in 1997 to commemorate its 100th anniversary. [^tightgrove]
 
-<!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
-     image-path is just the filename: upload your images into this essay's folder,
-     next to index.md. -->
-
+The Lobo finds an apt home in the man-made forest on the edge of campus. Tight Grove, a cluster of ponderosa pine trees and Rio Grande cottonwoods transplanted from the Sandia Mountains, was created by and named for then-University President William George Tight and the students who transplanted the trees in 1905.[^tightgrove2] Tight Grove and the Lobo statue serve as a peaceful retreat on campus and a reminder of the state's natural beauty. 
+ 
+{% include scrollybox/bg.html
+  height="120"
+  image-url="lobo-tatschl-01.jpg"
+  pre-box-space = "50vh"
+  font-size = "250%"
+  line-height = "150%"
+%}
 {% include images/figure.html
   class="img-center"
   width="100%"
