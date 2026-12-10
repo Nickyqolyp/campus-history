@@ -1,13 +1,14 @@
 ---
-# Change these five lines as soon as you copy this starter.
-title: UNM Stautues
-author: Nickolas Quintana
-category: Public Art                 # change to a category from the student guide
-header-image: Unm -statue - UNM photographer-nickq .png   # the filename of your own image
-header-caption: UNM Archives Plain text only, no links.
 
-# Fill these in later, once your research is under way.
-card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
+title: UNM Statues
+author: Nickolas Quintana
+layout: essay
+popup-teaser: Walking around The University of New Mexico campus have you wondered about the art, "Why this piece", or what the meaning of them are. Let's break it down, the common meaning of each is to represent the common culture of New Mexico; the identity, education, nature and community experiences and culture.
+card-description: lets begin with Mains statues of UNM , the Lobo statue, it is John Tatschl's Lobo statue erected in 1947. This caused a trend causing various other lobo statues to have appeared on the campus in the following years. This was all caused by a Lobo looking over the west side of campus, upspringing the craze to surrounding lobos in various sizes, as well as bringing home a school mascot.
+header-image: lobo-header-1.jpg
+header-title: The Lobo Statues
+header-position: 0px
+category: Public Art
 start:                                   # the year your story begins, shown on the map
 
 # Leave this line as it is.
