@@ -19,7 +19,7 @@ The Lobo: A Symbol of UNM Pride
 As you explore the University of New Mexico campus, youll notice several public art installations featuring the universitys beloved mascot, the Lobo. First introduced as a school symbol in 1920, the Lobo represents strength, teamwork, courage, and school pride. Over the years, different Lobo sculptures have become recognizable landmarks throughout campus.
 {% include images/figure.html class="img-center" width="100%" height="100" caption="One of the smaller _Spirit of the Lobo_ statues posed near the Duck Pond" image-path="lobo-snow-1.jpg"%}
 
-## Lobo In Tight Grove
+## Lobo in the grove
 
 {% include images/figure.html class="img-center" width="100%" height="100" caption="Sculpture Dedication. December 8, 1997." image-path="lobo-tight-grove-5.jpg"%} 
 
