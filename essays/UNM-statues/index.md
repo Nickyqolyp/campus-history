@@ -77,9 +77,10 @@ Replace this caption. Plain text only in carousels, so spell out the source inst
 
 Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
 
-## Evidence
+## First hand sources of the Lobo and Dancers
 
-Use this section to show readers a document, not just a photograph. Scanned letters, meeting minutes, ledgers, clippings, and blueprints all reward close looking, and they prove you spent time in the boxes.
+The evidence for the Stautues and art for the Unm pieces was very limited. The first hand sources where hard to find, and i had to relate to the internet the most. These three sources provide firsthand evidence of the creation, meaning, and public reception of UNM campus art. The May 10, 1996, Albuquerque Tribune article by David Craven, Fiesta Dancers Isnt Publics Kind of Prettyand Thats Good, documents public reactions to Luis Jimnezs sculpture and its connection to Mexican American culture and identity. Jimnezs original design drawing, labeled Base for Fiesta, shows the planned eight-foot fiberglass figures, measurements, layout, and landscaping, providing direct evidence of the artistic planning process. Finally, the photograph of John Tatschls bronze Lobo sculpture and its memorial plaque documents the universitys World War II memorial and identifies Tatschl as the artist. Together, these sources show how UNM used public art to preserve history, represent cultural identity, and reflect changing campus values. 
+
 
 <!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
      is over 1200px tall and swallows the screen, so center it and leave it near 55%.
@@ -96,7 +97,9 @@ Explain what the document says, what it does not say, and how it fits the story.
 
 ## Why This History Matters
 
-End by returning to the present. How should readers see this campus place, person, organization, object, or event differently after reading your essay? Point to continued use, memory, loss, gaps in the archive, or campus change rather than announcing a conclusion.
+The history of UNMs public art matters because these sculptures preserve stories that continue to shape the universitys identity today. The Lobo memorial represents the universitys connection to its students, alumni, and World War II history, while Fiesta Dancers reflects New Mexicos Mexican American culture and challenges traditional ideas of art and beauty. Their history helps students see campus landmarks as more than decorations; they are reminders of the people, cultures, and events that shaped UNM. Preserving their original designs, photographs, and historical records also ensures that future generations understand the stories behind the artwork
+
+
 
 {% capture bibliography %}
 - Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
