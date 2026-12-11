@@ -39,11 +39,12 @@ Today, Tight Grove provides a peaceful place for students and visitors to enjoy 
 
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
 
-## What Changed
+## Fiesta dancer 
 
-Use this section to explain change over time. What did your topic used to be? How did people use it, describe it, fund it, argue about it, rename it, neglect it, preserve it, or forget it?
+Luis Jimenezs Fiesta Dancers (1996) was created through New Mexicos 1% for the Arts Program and installed on Cornell Mall at the University of New Mexico, west of the Fine Arts Center. 
+Originally introduced as a colorful representation of Mexican culture, the fiberglass sculpture depicts a couple performing the traditional Jarabe dance. Over time, it has become an important part of UNMs campus identity, representing Mexican American heritage, cultural diversity, and community traditions. However, years of outdoor exposure caused its colors to fade, leading to restoration efforts in 2019 to preserve its original appearance. 
+Its history reflects a larger pattern at UNM of using public art to recognize different cultures, preserve cultural history, and make the campus more welcoming and representative of New Mexicos diverse communities.
 
-This is a good place to connect your specific topic to a larger campus pattern: enrollment growth, architecture, student life, race, gender, labor, protest, public memory, administration, technology, or access.
 
 <!-- Carousel: use when you have three or more images that belong together but do not
      each need their own paragraph. Images are split on commas, captions on the | character.
