@@ -26,7 +26,7 @@ As you explore the University of New Mexico campus, youll notice several public 
  The Lobo statue in Tight Grove offers a unique connection between UNMs campus and New Mexicos natural environment. Located among the tall ponderosa pine trees near University Boulevard and Central Avenue, the sculpture creates the feeling of encountering a wolf in its natural surroundings.
 Created by sculptor Michelle Middleton and cast by Richard Wortman, the statue was donated by the UNM Alumni Association in 1997 in celebration of the universitys 100th anniversary.
 Tight Grove itself has an interesting history. The area was established in 1905 when students planted trees under the leadership of University President William George Tight. The grove includes ponderosa pines and Rio Grande cottonwoods that were brought from the Sandia Mountains.
-Today, Tight Grove provides a peaceful place for students and visitors to enjoy nature while appreciating UNMs history. Together, the grove and the Lobo sculpture represent the universitys connection to its community, traditions, and New Mexicos natural beauty.
+Today, Tight Grove provides a peaceful place for students and visitors to enjoy nature while appreciating UNMs history. Together, the grove and the Lobo sculpture represent the universitys connection to its community, traditions, and New Mexicos natural beauty.![UNM-lobo](<Unm-Lobo- archicve-photo.jpg>)
 
 {% include scrollybox/bg.html
   height="120"
