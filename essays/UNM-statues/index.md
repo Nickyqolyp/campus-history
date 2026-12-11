@@ -16,12 +16,12 @@ layout: essay
 ---
 
 The Lobo: A Symbol of UNM Pride
-As you explore the University of New Mexico campus, youll notice several public art installations featuring the universitys beloved mascot, the Lobo. First introduced as a school symbol in 1920, the Lobo represents strength, teamwork, courage, and school pride. Over the years, different Lobo sculptures have become recognizable landmarks throughout campus.
+As you explore the University of New Mexico campus, youll notice several public art installations featuring the universitys beloved mascot, the Lobo. First introduced as a school symbol in 1920, the Lobo represents strength, teamwork, courage, and school pride. Over the years, different Lobo sculptures have become recognizable landmarks throughout campus.![lobo up close](<Lobo up close .JPG>)
 {% include images/figure.html class="img-center" width="100%" height="100" caption="One of the smaller _Unm-lobo-archive-photo.jpg_ statues posed near the Duck Pond" image-path="lobo-snow-1.jpg"%}
 
 ## Lobo in the grove
 
-{% ![alt text](<Unm-Lobo- archicve-photo.jpg>)include images/figure.html class="img-center" width="100%" height="100" caption="Sculpture Dedication. December 8, 1997." image-path="lobo-tight-grove-5.jpg"%} 
+{% ![Unm-lobo-arcive photo-jpg](<Unm-Lobo- archicve-photo.jpg>)include images/figure.html class="img-center" width="100%" height="100" caption="Sculpture Dedication. December 8, 1997." image-path="lobo-tight-grove-5.jpg"%} 
 
  The Lobo statue in Tight Grove offers a unique connection between UNMs campus and New Mexicos natural environment. Located among the tall ponderosa pine trees near University Boulevard and Central Avenue, the sculpture creates the feeling of encountering a wolf in its natural surroundings.
 Created by sculptor Michelle Middleton and cast by Richard Wortman, the statue was donated by the UNM Alumni Association in 1997 in celebration of the universitys 100th anniversary.
