@@ -21,7 +21,7 @@ As you explore the University of New Mexico campus, youll notice several public 
 
 ## Lobo in the grove
 
-{% include images/figure.html class="img-center" width="100%" height="100" caption="Sculpture Dedication. December 8, 1997." image-path="lobo-tight-grove-5.jpg"%} 
+{% ![alt text](<Unm-Lobo- archicve-photo.jpg>)include images/figure.html class="img-center" width="100%" height="100" caption="Sculpture Dedication. December 8, 1997." image-path="lobo-tight-grove-5.jpg"%} 
 
  The Lobo statue in Tight Grove offers a unique connection between UNMs campus and New Mexicos natural environment. Located among the tall ponderosa pine trees near University Boulevard and Central Avenue, the sculpture creates the feeling of encountering a wolf in its natural surroundings.
 Created by sculptor Michelle Middleton and cast by Richard Wortman, the statue was donated by the UNM Alumni Association in 1997 in celebration of the universitys 100th anniversary.
