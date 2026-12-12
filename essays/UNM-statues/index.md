@@ -9,7 +9,7 @@ header-image: essays/UNM-statues/Lobo up close .JPG
 header-title: The Lobo Statues
 header-position: 0px
 category: Public Art
-start:                                   # the year your story begins, shown on the map
+start: 12/11/2006                            # the year your story begins, shown on the map
 
 # Leave this line as it is.
 
@@ -36,13 +36,10 @@ Today, Tight Grove provides a peaceful place for students and visitors to enjoy 
   line-height = "150%"
 %}
 
-
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
-
 ## Fiesta dancer 
 
-Luis Jimenezs Fiesta Dancers (1996) was created through New Mexicos 1% for the Arts Program and installed on Cornell Mall at the University of New Mexico, west of the Fine Arts Center. 
-Originally introduced as a colorful representation of Mexican culture, the fiberglass sculpture depicts a couple performing the traditional Jarabe dance. Over time, it has become an important part of UNMs campus identity, representing Mexican American heritage, cultural diversity, and community traditions. However, years of outdoor exposure caused its colors to fade, leading to restoration efforts in 2019 to preserve its original appearance. 
+Luis Jimenezs Fiesta Dancers (1996) was created through New Mexicos 1% for the Arts Program and installed on Cornell Mall at the University of New Mexico, west side of the Fine Arts Center. 
+Originally it was introduced as a colorful representation of Mexican culture, the fiberglass sculpture depicts a couple performing the traditional Jarabe dance. Over time, it has become an important part of UNMs campus identity, representing Mexican American heritage, cultural diversity, and community traditions. However, years of outdoor exposure caused its colors to fade, leading to restoration efforts in 2019 to preserve its original appearance. 
 Its history reflects a larger pattern at UNM of using public art to recognize different cultures, preserve cultural history, and make the campus more welcoming and representative of New Mexicos diverse communities.
 
 
@@ -57,16 +54,16 @@ sample-second-photo.jpg,
 sample-primary-source.jpg" | split: ','
 %}
 
-{% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
+{% assign headers =Fiesta Dancers 
+"Replace with a short slide title, UNM lobo Facilities
+Replace with a short slide title, Sculpture documentation 
 Replace with a short slide title" | split: ','
 %}
 
-{% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
+{% assign captions = The fiesta dancers shows the realtity of New Mexican culture, brightness, and level of divercity the state brings. iesta Dancer-UNMA 012, 1996 Karen Muzur Photraph, indentifier 012-publicationm outdoormaincampus-0006
+"Replace this caption. UNMA 028, Box 0 Ealry Campuys Facilityies.
+Replace this caption.UNMA 028,Box 53 _ LOBO sculpture documentations
+Replace this caption. ." | split: '|'
 %}
 
 {% include images/carousel.html
@@ -75,11 +72,9 @@ Replace this caption. Plain text only in carousels, so spell out the source inst
   captions=captions
 %}
 
-Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
-
 ## First hand sources of the Lobo and Dancers
 
-The evidence for the Stautues and art for the Unm pieces was very limited. The first hand sources where hard to find, and i had to relate to the internet the most. These three sources provide firsthand evidence of the creation, meaning, and public reception of UNM campus art. The May 10, 1996, Albuquerque Tribune article by David Craven, Fiesta Dancers Isnt Publics Kind of Prettyand Thats Good, documents public reactions to Luis Jimnezs sculpture and its connection to Mexican American culture and identity. Jimnezs original design drawing, labeled Base for Fiesta, shows the planned eight-foot fiberglass figures, measurements, layout, and landscaping, providing direct evidence of the artistic planning process. Finally, the photograph of John Tatschls bronze Lobo sculpture and its memorial plaque documents the universitys World War II memorial and identifies Tatschl as the artist. Together, these sources show how UNM used public art to preserve history, represent cultural identity, and reflect changing campus values. 
+ The evidence of the creation, meaning, and public reception of UNM campus art, are the most valuable sources towrds the informational journey. The May 10, 1996, Albuquerque Tribune article by David Craven, Fiesta Dancers Isnt Publics Kind of Prettyand Thats Good, documents public reactions to Luis Jimnezs sculpture and its connection to Mexican American culture and identity. Jimnezs original design drawing, labeled Base for Fiesta, shows the planned eight-foot fiberglass figures, measurements, layout, and landscaping, providing direct evidence of the artistic planning process. Finally, the photograph of John Tatschls bronze Lobo sculpture and its memorial plaque documents the universitys World War II memorial and identifies Tatschl as the artist. Together, these sources show how UNM used public art to preserve history, represent cultural identity, and reflect changing campus values. The sources provided where the strongest acquired, the sources for first hand acounts where very vegue in the UNM. archive.
 
 
 <!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
@@ -89,7 +84,7 @@ The evidence for the Stautues and art for the Unm pieces was very limited. The f
 {% include images/figure.html
   class="img-center"
   width="55%"
-  caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
+  caption=" The start iof it all. the Scetch for the fiesta dancers, gleaing the heith, with, and artistic standard. Luis Jimenez Base for friesta drawing, related sketches, plans and correspondences."
   image-path="sample-primary-source.jpg"
 %}
 
@@ -102,10 +97,15 @@ The history of UNMs public art matters because these sculptures preserve stories
 
 
 {% capture bibliography %}
-- Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
-- Replace this with your second source.
-- Replace this with your third source.
-{% endcapture %}
+- Fiesta Dancer-UNMA 012, 1996 Karen Muzur Photraph, indentifier 012-publicationm outdoormaincampus-0006, respsitory Center fir Southwest Research, UNM libraries
+ original Newspaper - The albuqurque Tribune. May 10, 1996. David craven> " Fiesta Dancers isnt public kid oif pretty" section: Perspective, page B4
+ Arvival references 
+ UNMA 028, Box 0 Ealry Campuys Facilityies.
+ UNMA 028,Box 53 _ LOBO sculpture documentations
+ UNMA 028- Department of Facility Planning Records
+- (https://nmdc.unm.edu/digital/collection/ULPhotoImag/id/3474/rec/7)
+-(https://nmdc.unm.edu/digital/collection/ULPhotoImag/id/588/rec/9)
+{% endcapture %} 
 
 {% include typography/bibliography.html
   title="Bibliography"
