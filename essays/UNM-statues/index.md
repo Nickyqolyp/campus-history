@@ -88,8 +88,6 @@ Replace this caption. ." | split: '|'
   image-path="sample-primary-source.jpg"
 %}
 
-Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
-
 ## Why This History Matters
 
 The history of UNMs public art matters because these sculptures preserve stories that continue to shape the universitys identity today. The Lobo memorial represents the universitys connection to its students, alumni, and World War II history, while Fiesta Dancers reflects New Mexicos Mexican American culture and challenges traditional ideas of art and beauty. Their history helps students see campus landmarks as more than decorations; they are reminders of the people, cultures, and events that shaped UNM. Preserving their original designs, photographs, and historical records also ensures that future generations understand the stories behind the artwork
