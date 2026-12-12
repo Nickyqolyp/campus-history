@@ -95,14 +95,14 @@ The history of UNMs public art matters because these sculptures preserve stories
 
 
 {% capture bibliography %}
-- Fiesta Dancer-UNMA 012, 1996 Karen Muzur Photraph, indentifier 012-publicationm outdoormaincampus-0006, respsitory Center fir Southwest Research, UNM libraries
+ Fiesta Dancer-UNMA 012, 1996 Karen Muzur Photraph, indentifier 012-publicationm outdoormaincampus-0006, respsitory Center fir Southwest Research, UNM libraries
  original Newspaper - The albuqurque Tribune. May 10, 1996. David craven> " Fiesta Dancers isnt public kid oif pretty" section: Perspective, page B4
  Arvival references 
  UNMA 028, Box 0 Ealry Campuys Facilityies.
  UNMA 028,Box 53 _ LOBO sculpture documentations
  UNMA 028- Department of Facility Planning Records
-- (https://nmdc.unm.edu/digital/collection/ULPhotoImag/id/3474/rec/7)
--(https://nmdc.unm.edu/digital/collection/ULPhotoImag/id/588/rec/9)
+ (https://nmdc.unm.edu/digital/collection/ULPhotoImag/id/3474/rec/7)
+(https://nmdc.unm.edu/digital/collection/ULPhotoImag/id/588/rec/9)
 {% endcapture %} 
 
 {% include typography/bibliography.html
